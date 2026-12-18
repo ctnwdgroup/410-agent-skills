@@ -1,0 +1,19 @@
+name: decision_shelf
+title: Decision Shelf
+description: The ruling lifecycle behind a decision queue, where no card exists until the record is checked, duplicates merge by key, a ruled key cannot reopen without written new evidence, and a ruling counts as applied only when the next action is laned or done.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no worker close reports a human blocker without a card key, no ruled key is re-asked without a reopening reason in its history, and no ruling sits unapplied past two tick intervals without resurfacing. One violation of any of these fails this change.
+    window_days: 30
+  rationale: Blockers kept getting buried in reports and chat, rulings were treated as done when they were only seen, and settled questions were re-asked by workers who never saw the answer. A keyed card store with mechanical collision rules, an applied test and a resurfacing tick turns the human's attention into a managed queue with a provable follow-through.
+  review_after: 2027-01-16T00:00:00+00:00
+  reviewed_at: 2026-12-17T00:00:00+00:00
