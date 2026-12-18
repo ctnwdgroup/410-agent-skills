@@ -1,0 +1,19 @@
+name: certainty_drift
+title: Certainty Drift
+description: Compare a draft written in the owner's voice against the owner's source words and flag certainty crossings, where a hedged source comes out flat, a hedge is dropped, or a committed source comes out hedged, with a self-testing marker checker.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no draft in the owner's voice reaches the owner or a reader with a certainty crossing a human has to catch, and the checker's self-test passes with every planted drift caught and zero false positives on every day the checker runs. One human-caught crossing fails this change.
+    window_days: 30
+  rationale: Drafting in an owner's voice repeatedly upgraded hedged source claims into flat statements and softened flat commitments into hedges, while the facts stayed accurate, so ordinary fact checking never caught it. A marker-based checker with three flag classes and a growing self-test turns certainty preservation into a mechanical gate instead of a hope.
+  review_after: 2027-01-16T00:00:00+00:00
+  reviewed_at: 2026-12-17T00:00:00+00:00
