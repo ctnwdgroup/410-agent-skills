@@ -1,0 +1,19 @@
+name: break_it_rotation
+title: Break-It Rotation
+description: Run adversarial self-testing of your own operation on a standing rotation, where every break registers paired with a cure, a cure counts only on an independent retest pass, fixtures bank permanently, and every tick reports breaks banked, pairing violations and unretested cures.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, pairing violations stay at zero, every closed break carries a retest pass as its closing event, every banked break has a fixture written in the same pass, and no dispatched lane passes twice its return window without being named in a tick report. One violation of any of these fails this change.
+    window_days: 30
+  rationale: Self-testing programs decay in predictable ways, findings announced and patched without retest, cures queued with no exit, lanes dying silently and rosters claiming coverage that never fires. A driver with a mechanical pairing rule, a retest-only close and per-tick counter-metrics makes each of those decays visible the tick it starts.
+  review_after: 2027-01-16T00:00:00+00:00
+  reviewed_at: 2026-12-17T00:00:00+00:00
