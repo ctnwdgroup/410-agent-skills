@@ -1,0 +1,19 @@
+name: escape_brake
+title: Escape Brake
+description: Charge every defect found after a gate to the stage that passed it, and raise that stage's inspection depth automatically by a fixed seat step until it runs a fixed window of consecutive clean items, counted from an append-only ledger.
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every confirmed escape appears in the ledger the same working day with a charged stage, every escalated stage passes items only at its raised seat count, and no stage de-escalates without 10 consecutive clean gated items counted from the records. One unlogged escape, one under-depth pass, or one paper de-escalation fails this change.
+    window_days: 30
+  rationale: Defects kept slipping gates that had already verified the work, and each slip was cured as an isolated incident while the gate that missed it kept the inspection depth that had just failed. Automatic arithmetic escalation, charged to the stage and counted from an append-only ledger, forces the depth back up without a meeting or a judgment call.
+  review_after: 2027-01-16T00:00:00+00:00
+  reviewed_at: 2026-12-17T00:00:00+00:00
